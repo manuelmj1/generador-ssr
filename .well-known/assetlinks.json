@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.manuelmj1.statusssr",
+      "sha256_cert_fingerprints": [
+        "TU:HU:EL:LA:SH:A2:56:DE:TU:KE:YS:TO:RE:EN:MA:YU:SC:UL:AS:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX:XX"
+      ]
+    }
+  }
+]
